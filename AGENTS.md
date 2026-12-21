@@ -99,6 +99,8 @@ persisted). Key facts before modifying:
   `/llm.txt` 301-redirects to it via `public/_redirects`.
 - `public/_headers` advertises `llms.txt`, the AI catalog, and the sitemap through `Link`
   headers on `/` (RFC 8288), and sets cache rules (Cloudflare ignores `.htaccess`).
+- `wrangler.jsonc` configures the Cloudflare Workers deploy. Keep its `previews` block: branch
+  builds run `wrangler preview`, which fails without it.
 - `public/robots.txt` declares Content Signals (`search=yes, ai-input=yes, ai-train=no`).
 
 ## SEO
