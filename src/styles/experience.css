@@ -190,7 +190,12 @@
   .timeline-card   { padding: 20px; }
 }
 @media (min-width: 769px) {
-  .education-grid > :last-child:nth-child(odd) {
+  /* The first entry leads the section on a row of its own. */
+  .education-grid > :first-child {
+    grid-column: 1 / -1;
+  }
+  /* With the lead row taken, an even last child sits alone: center it. */
+  .education-grid > :last-child:nth-child(even):not(:first-child) {
     grid-column: 1 / -1;
     max-width: calc(50% - 10px);
     justify-self: center;

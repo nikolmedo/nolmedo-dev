@@ -66,14 +66,14 @@ export const educationData: EducationEntry[] = [
     period: "2020",
   },
   {
-    degree: "Higher Technical Degree in Programming",
-    school: "Universidad Tecnológica Nacional, Argentina",
-    period: "2015 - 2017",
-  },
-  {
     degree: "Diploma - Android Advanced Programming",
     school: "Universidad Tecnológica Nacional, Argentina",
     period: "2015",
+  },
+  {
+    degree: "Higher Technical Degree in Programming",
+    school: "Universidad Tecnológica Nacional, Argentina",
+    period: "2015 - 2017",
   },
   {
     degree: "Bachelor of Science - Software Engineering (incomplete)",
