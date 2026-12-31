@@ -59,6 +59,12 @@
   -webkit-text-stroke: 1px var(--bp-ink);
   text-shadow: none;
 }
+/* Previews become single-ink prints on the paper; paint only, same box */
+.nolmedo-root[data-blueprint] .project-media { background: color-mix(in srgb, var(--bp-ink) 72%, var(--bp-paper)); }
+.nolmedo-root[data-blueprint] .project-media img {
+  filter: grayscale(1);
+  mix-blend-mode: multiply;
+}
 .nolmedo-root[data-blueprint] .hero-fanout { opacity: 1; }
 
 /* ── Annotation layer ── */

@@ -25,6 +25,7 @@ Single-page app, all sections rendered in [`src/App.tsx`](src/App.tsx):
 | `src/components/PCBBackground.tsx` | Procedural canvas circuit-board background (see below) |
 | `src/components/BlueprintOverlay.tsx` + `src/styles/blueprint.css` | Blueprint view (see below) |
 | `src/data/*.ts` | All content (experience, projects, tech, nav links) as typed data. Edit content here, never in components |
+| `src/assets/projects/` | Illustrated project covers in one shared style: 16:9 WebP named `<project>-<width>.webp`, in two widths (640 and 1200; 1440 for the featured one). Imported in `projectsData.ts`, where `image` (with alt text) is required |
 | `src/hooks/useWebMCP.ts` | WebMCP tool registration (`document.modelContext`, falling back to `navigator.modelContext`, + `window.webmcp` console helper) |
 | `src/hooks/useFeedback.ts` + `src/utils/feedbackManager.ts` | Web Audio synthesized click sounds + Vibration API haptics, mute state in `localStorage` |
 | `src/hooks/useReveal.ts` | Scroll-reveal via IntersectionObserver (`.reveal` / `.revealed` classes) |

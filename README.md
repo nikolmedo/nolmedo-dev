@@ -54,11 +54,11 @@ The background is a small physics-flavored simulation, not a static asset
 <table>
 <tr>
 <td width="50%"><img src="docs/screenshots/hero-cyberpunk.png" alt="The same hero section switched to the cyberpunk theme, PCB traces recolored to yellow, magenta and cyan"></td>
-<td width="50%"><img src="docs/screenshots/projects.png" alt="The projects grid over the PCB background: a full-width featured card, two rows of two cards, and a centered last card"></td>
+<td width="50%"><img src="docs/screenshots/projects.png" alt="The projects grid over the PCB background: a full-width featured card with its cover beside the text, then rows of two cards, each topped by an illustrated cover"></td>
 </tr>
 <tr>
 <td><b>Live theme switch</b> — the PCB background, text, and every accent cross-fade to <code>cyberpunk</code> without a reload.</td>
-<td><b>Projects grid</b> — each card's accent color comes from the active theme's CSS variables; the featured project spans the full width and a lone last card is centered.</td>
+<td><b>Projects grid</b> — each card's accent color comes from the active theme's CSS variables; every project leads with an illustrated cover, and the featured one spans the full width.</td>
 </tr>
 </table>
 
@@ -112,6 +112,7 @@ src/
 │   ├── Navbar.tsx           # Navigation, theme, blueprint & mute controls
 │   ├── BlueprintOverlay.tsx # Lazy annotation layer and spec sheet for blueprint view
 │   └── ...                  # Hero, About, TechStack, Projects, Experience, Contact
+├── assets/projects/         # Illustrated project covers (16:9 WebP)
 ├── data/                    # Content as typed data (experience, projects, tech, nav)
 ├── hooks/                   # useWebMCP, useReveal, useFeedback
 ├── styles/                  # One CSS file per component + global themes
@@ -166,6 +167,7 @@ degree in Developing with AI.
 | Project | Description | Tags |
 |---------|-------------|------|
 | [Socialtrix](https://socialtrix.ai/) ⭐ | **Lead project, built as my Master's project.** Honest Instagram and YouTube analytics for creators and teams: reach, engagement, growth and audience dashboards built only from official platform data, AI review of individual Reels, shareable brand dashboards, and team access with per-account permissions. | `Analytics` `Instagram API` `YouTube API` `Generative AI` |
+| [Zenmai](https://github.com/nikolmedo/zenmai) | An original open-world robot RPG with tactical, part-by-part duels: build a wind-up robot from salvaged parts, explore a seaside city where time stopped at 11:11, and choose exactly which part of a rival to hit. | `Godot` `GDScript` `Shaders` `RPG` |
 | [ClaudePulse](https://github.com/nikolmedo/ClaudePulse) | Home Assistant custom integration that monitors Claude.ai usage metrics in a Home Assistant dashboard. 10 sensor entities, automatic updates every 2 minutes. | `Python` `Home Assistant` `HACS` `Anthropic` |
 | [AIOversight](https://github.com/nikolmedo/AIOversight) | Desktop tray app that monitors AI coding agents in real time: instant notifications when an agent finishes or needs approval, plus quota and spend tracking across Anthropic, OpenAI, Copilot, and Cursor. Local-first, no cloud, no telemetry. | `TypeScript` `Electron` `Claude Code` `OpenAI` |
 | [PixelPotion](https://github.com/nikolmedo/PixelPotion) | Raspberry Pi camera that transforms photos into artistic styles (Pixar 3D, anime, watercolor, oil painting, cyberpunk) at the press of a physical button. Powered by Gemini, delivered via Telegram. | `Python` `Raspberry Pi` `Gemini` `IoT` |
