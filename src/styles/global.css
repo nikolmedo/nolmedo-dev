@@ -351,7 +351,7 @@ a {
   .nolmedo-root.nolmedo-root :is(.project-card, .tech-chip, .timeline-card, .about-card, .education-card, .tech-category-label, .mute-toggle):is(:hover, :focus-within),
   .nolmedo-root.nolmedo-root :is(.tech-category-dimmed, .tech-chip-active, .tech-chip-active:hover),
   .nolmedo-root.nolmedo-root :is(.tech-chip-active .tech-chip-dot, .tech-category-selected .tech-node, .education-card:hover .edu-node),
-  .nolmedo-root.nolmedo-root :is(.project-github-link:hover .project-github-arrow, .mute-toggle:active .mute-icon) { transform: none; }
+  .nolmedo-root.nolmedo-root :is(.project-card:is(:hover, :focus-within) .project-media img, .project-github-link:hover .project-github-arrow, .mute-toggle:active .mute-icon) { transform: none; }
   ::view-transition-old(root),
   ::view-transition-new(root) { animation: none; }
 }
